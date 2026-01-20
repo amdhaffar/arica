@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+pdt.db
+.env
+.venv/
